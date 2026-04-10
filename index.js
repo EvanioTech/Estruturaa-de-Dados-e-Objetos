@@ -19,8 +19,33 @@ function generateInvoice(invoice) {
 
     for (let index in invoice.products){
 let [productName, productPrice] = invoice.products[index]
-
+        console.log(`comprou os produtos: ${productName} ${productPrice}`)
     }
-    console.log(`comprou os produtos: ${invoice.products}`)
+   
     
 }
+
+
+class convidado {
+    constructor(nome,idade,sexo) {
+        this.nome = nome,
+        this.idade = idade,
+        this.sexo = sexo
+    }
+
+    aviso() {
+        console.log(`O convidado ${this.nome} chegou!`)
+    }
+}
+
+let pessoa = new convidado("Manoel", 31, "Masculino")
+let pessoa2 = new convidado("Toin", 30, "Masculino")
+
+pessoa.aviso()
+pessoa2.aviso()
+
+
+
+
+
+
